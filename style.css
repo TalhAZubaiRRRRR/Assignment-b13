@@ -15,13 +15,11 @@ header{
 nav{
     width: 1600px;
     height: 92px;
-    /* align-items: center; */
+
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
-    /* padding: 24px 120px 16px 120px; */
-    /* justify-content: space-evenly; */
-
+    
     
 }
 .logo{
@@ -39,12 +37,8 @@ nav .menu{
     list-style: none;
     gap: 32px;
     align-items: center;
-    /* margin: 0 auto; */
-    /* margin-top: 34px;
-    margin-left:345px ;
-    margin-right:300px ;
-    margin-bottom:34px ;
-     */
+    
+     
     
 }
 /* dobble style */
@@ -137,7 +131,8 @@ nav .menu a{
     border-radius: 4px;
     font-size: 16px;
     font-weight: 600;
-    margin: 32px 16px 180px 568px ;
+    margin-right: 16px;
+    
     cursor: pointer;
 
 }
@@ -388,4 +383,8 @@ nav .menu a{
 .social-link p{
     color: #F7F6F2;
 
+}
+.bttn{
+    text-align: center;
+    margin-top: 32px;
 }
